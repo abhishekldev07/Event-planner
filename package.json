@@ -1,0 +1,11 @@
+{
+  "name": "plan-your-events",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.js",
+    "dev": "npm run build && node src/serve.js",
+    "start": "node src/serve.js"
+  },
+  "engines": { "node": ">=20" }
+}
