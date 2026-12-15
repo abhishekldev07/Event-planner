@@ -10,8 +10,8 @@ writeFileSync('docs/.nojekyll','')
 
 build('index',`
 <section class="film dark">
-  <picture class="cover"><source media="(max-aspect-ratio: 4/5)" srcset="assets/portrait.jpg?v=2"><img alt="" fetchpriority="high" src="assets/film.jpg?v=2"></picture>
-  <video muted autoplay loop playsinline aria-hidden="true" preload="none" poster="assets/film.jpg?v=2"></video>
+  <picture class="cover"><source media="(max-aspect-ratio: 4/5)" srcset="assets/portrait.jpg?v=3"><img alt="" fetchpriority="high" src="assets/film.jpg?v=3"></picture>
+  <video muted autoplay loop playsinline aria-hidden="true" preload="none" poster="assets/film.jpg?v=3"></video>
   <div class="opening">
     <p class="eyebrow">Wedding &amp; Event Planning</p>
     <h1>Your moments.<br><em>Beautifully planned.</em></h1>
@@ -36,7 +36,7 @@ build('index',`
 <section class="selected pad">
   <div class="section-title"><div><p class="eyebrow">Selected celebrations</p><h2>From our <em>album.</em></h2></div>${button('View All Our Work','work.html','link')}</div>
   <div class="selection">
-    ${[['wedding','The garland exchange','moments'],['flower-canopy','Under the flowers','decor'],['dinner-dusk','Dinner at dusk','details']].map(([name,label,filter])=>`<a href="work.html?filter=${filter}#album">${photo(name,'reveal',false,'(max-width:700px) 75vw, 35vw')}<span>${label} ${arrow}</span></a>`).join('')}
+    ${[['wedding','The garland exchange','moments'],['under-the-flowers','Under the flowers','decor'],['dinner-dusk','Dinner at dusk','details']].map(([name,label,filter])=>`<a href="work.html?filter=${filter}#album">${photo(name,'reveal',false,'(max-width:700px) 75vw, 35vw')}<span>${label} ${arrow}</span></a>`).join('')}
   </div>
 </section>
 <section class="belief dark">
@@ -51,7 +51,7 @@ build('index',`
   <div class="copy"><p class="eyebrow">Our services</p><h2>From the first idea <em>to the final toast.</em></h2>
   <p>A plan for the day, flowers for the room, a team to keep the celebration flowing. Tell us where you’d like a hand.</p>
   ${button('Explore Our Services','services.html','link')}</div>
-  <div class="service-photo">${photo('shoe-game','reveal')}${photo('floral-welcome','inset reveal',false,'25vw')}</div>
+  <div class="service-photo">${photo('shoe-game','reveal')}${photo('garden-roses','inset reveal',false,'25vw')}</div>
 </section>
 <section class="quote pad">
   ${stars}

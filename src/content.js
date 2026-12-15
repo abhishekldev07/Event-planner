@@ -8,11 +8,16 @@ export const pages = {
 }
 
 export const photos = {
-  'flower-canopy': [1600,1782,'White and yellow flower garlands suspended beneath a sunlit tree'],
-  'dinner-dusk': [1536,2608,'Terrace dinner table with a red runner beneath string lights at sunset'],
+  'flower-canopy': [1600,1782,'Yellow and white garlands forming a round canopy beneath a leafy tree'],
+  'under-the-flowers': [1440,1800,'White flower garlands, banana leaves and brass lamps over a garden ceremony space'],
+  'dinner-dusk': [1600,2016,'A long dinner table set with sage green napkins, gold cutlery and blush roses'],
+  'a-day': [1600,2152,'A couple posing with sunglasses and a She said yes sign under sunflowers'],
+  'rose-banquet': [1600,2004,'Red roses framing an ivory stage and a candlelit banquet table'],
+  'a-rhythm': [1600,1805,'A pair of golden seats beneath layers of flowers and hanging garlands'],
+  'throughout': [987,1024,'Three women in yellow and orange walking down the steps together'],
+  'garden-roses': [1600,2093,'A waterside arch draped in ivory fabric and deep red roses'],
   'sunny-stage': [1440,1791,'An outdoor yellow draped stage with sunflowers and hanging decorations'],
   'floral-welcome': [1600,2133,'A reception welcome mirror beside a flower arch and candlelit steps'],
-  'rose-banquet': [1600,2004,'A banquet room with a red rose canopy, cream sofas and candlelight'],
   'shoe-game': [1078,1460,'Guests cheering as a couple sit back to back for the wedding shoe game'],
   'sparkler-entry': [2560,1285,'A couple entering an evening celebration beneath sparklers and strings of lights'],
   wedding: [724,1018,'A bride in red and groom in ivory exchanging garlands beneath an arch of roses', 'moments'],
@@ -46,12 +51,12 @@ export const services = [
 ]
 
 export const beliefs = [
-  ['A day that feels like you','sunflowers','Tell us about the traditions you want to keep and the new ones you’d like to start. That’s where we begin.'],
+  ['A day that feels like you','a-day','Tell us about the traditions you want to keep and the new ones you’d like to start. That’s where we begin.'],
   ['Room to be present','sunny-stage','You should have time to sit with a grandparent, laugh with friends and take it all in. Leave the running order with us.'],
   ['A welcome for everyone','floral-welcome','A seat in the shade. Space to gather around a table. We think about how your guests will feel from the moment they arrive.'],
-  ['The smallest details','arch','The colour of a ribbon or a favourite flower tucked into the entrance can make a familiar room feel entirely yours.'],
-  ['A rhythm that feels natural','garlands','From the first welcome to the last goodbye, each part of your day needs space. We plan the transitions as carefully as the ceremony.'],
-  ['One team throughout','rose-banquet','Our work starts with listening and continues through the celebration. We keep the details together so your family can enjoy the day too.']
+  ['The smallest details','rose-banquet','The colour of a ribbon or a favourite flower tucked into the entrance can make a familiar room feel entirely yours.'],
+  ['A rhythm that feels natural','a-rhythm','From the first welcome to the last goodbye, each part of your day needs space. We plan the transitions as carefully as the ceremony.'],
+  ['One team throughout','throughout','Our work starts with listening and continues through the celebration. We keep the details together so your family can enjoy the day too.']
 ]
 
 // Excerpts from four separate messages, with light punctuation and spelling edits.

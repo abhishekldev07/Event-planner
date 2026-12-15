@@ -120,6 +120,14 @@ small{font:italic 400 28px var(--serif);color:var(--gold)}
 .pictures{position:relative;min-height:52vw}
 .pictures .photo{opacity:0;transition:opacity .7s}
 .pictures .active{opacity:1}
+.pictures .photo:first-child img,.pictures .photo:last-child img{object-position:center top}
+@media(min-width:701px){
+  .pictures{align-self:center;height:100%;min-height:0;max-height:60vw}
+}
+@media(min-width:701px) and (max-width:1100px){
+  .belief{grid-template-columns:44% 56%}
+  .pictures{max-height:55vw}
+}
 .chapters{padding:7vw 7vw 7vw 6vw;align-self:center}
 .chapters h2{margin-bottom:40px}
 summary{cursor:pointer;list-style:none;display:flex;align-items:center;font-size:clamp(25px,2.12vw,55px);letter-spacing:-.025em;gap:20px;padding:20px 0}
@@ -314,8 +322,6 @@ form .button{justify-self:start}
   .form-side{padding:4vw}
   .direct{flex-wrap:wrap;gap:15px}
   .chapters{padding:6vw 4vw}
-  .pictures .photo img{object-position:50% center}
-  .belief{grid-template-columns:43% 57%}
   .selection span{font-size:23px}
   .foot-top{flex-wrap:wrap}
 }
@@ -343,7 +349,6 @@ form .button{justify-self:start}
   .invitation img{object-position:50% 33%}
   .form-side{padding:8vw}
   .form-side h2{font-size:7vw}
-  .belief{grid-template-columns:36% 64%}
   .gallery.filtered{columns:2}
 }
 @media(max-width:700px){
@@ -396,8 +401,7 @@ form .button{justify-self:start}
   .selection a:not(:first-child) svg{display:none}
   .belief{gap:0}
   .pictures{height:88vw}
-  .pictures .photo:first-child img{object-position:center 7%!important}
-  .pictures img{object-position:center 42%!important}
+  .pictures img{object-position:center 42%}
   .chapters{padding:54px var(--pad) 65px}
   .chapters h2{margin-bottom:30px}
   summary{font-size:clamp(23px,6vw,36px);gap:12px}

@@ -44,14 +44,14 @@ if(video){
   const player=$('.player')
   const portrait=matchMedia('(max-aspect-ratio: 4/5)').matches
   const path=portrait?'assets/portrait':'assets/film'
-  video.poster=path+'.jpg?v=2'
+  video.poster=path+'.jpg?v=3'
   video.muted=true
   function state(playing){
     player.setAttribute('aria-label',playing?'Pause video':'Play video')
     player.classList.toggle('paused',!playing)
   }
   function play(){
-    if(!video.hasAttribute('src')) video.src=path+'.mp4?v=2'
+    if(!video.hasAttribute('src')) video.src=path+'.mp4?v=3'
     video.play().catch(()=>state(false))
   }
   video.onplaying=()=>{
