@@ -10,8 +10,8 @@ writeFileSync('docs/.nojekyll','')
 
 build('index',`
 <section class="film dark">
-  <picture class="cover"><source media="(max-aspect-ratio: 4/5)" srcset="assets/portrait.jpg"><img alt="" fetchpriority="high" src="assets/film.jpg"></picture>
-  <video muted autoplay loop playsinline aria-hidden="true" preload="none" poster="assets/film.jpg"></video>
+  <picture class="cover"><source media="(max-aspect-ratio: 4/5)" srcset="assets/portrait.jpg?v=2"><img alt="" fetchpriority="high" src="assets/film.jpg?v=2"></picture>
+  <video muted autoplay loop playsinline aria-hidden="true" preload="none" poster="assets/film.jpg?v=2"></video>
   <div class="opening">
     <p class="eyebrow">Wedding &amp; Event Planning</p>
     <h1>Your moments.<br><em>Beautifully planned.</em></h1>
@@ -24,7 +24,7 @@ build('index',`
   </div>
 </section>
 <section id="welcome" class="welcome pad">
-  <div class="stack">${photo('garden','reveal') }${photo('arch','inset reveal',false,'24vw')}</div>
+  <div class="stack">${photo('garden','reveal') }${photo('flower-canopy','inset reveal',false,'24vw')}</div>
   <div class="copy">
     <p class="eyebrow">Plan Your Events</p>
     <h2>More than a <em>beautiful setting.</em></h2>
@@ -36,7 +36,7 @@ build('index',`
 <section class="selected pad">
   <div class="section-title"><div><p class="eyebrow">Selected celebrations</p><h2>From our <em>album.</em></h2></div>${button('View All Our Work','work.html','link')}</div>
   <div class="selection">
-    ${[['wedding','The garland exchange','moments'],['marigolds','Under the flowers','decor'],['terrace','Dinner at dusk','details']].map(([name,label,filter])=>`<a href="work.html?filter=${filter}#album">${photo(name,'reveal',false,'(max-width:700px) 75vw, 35vw')}<span>${label} ${arrow}</span></a>`).join('')}
+    ${[['wedding','The garland exchange','moments'],['flower-canopy','Under the flowers','decor'],['dinner-dusk','Dinner at dusk','details']].map(([name,label,filter])=>`<a href="work.html?filter=${filter}#album">${photo(name,'reveal',false,'(max-width:700px) 75vw, 35vw')}<span>${label} ${arrow}</span></a>`).join('')}
   </div>
 </section>
 <section class="belief dark">
@@ -51,7 +51,7 @@ build('index',`
   <div class="copy"><p class="eyebrow">Our services</p><h2>From the first idea <em>to the final toast.</em></h2>
   <p>A plan for the day, flowers for the room, a team to keep the celebration flowing. Tell us where you’d like a hand.</p>
   ${button('Explore Our Services','services.html','link')}</div>
-  <div class="service-photo">${photo('canopy','reveal')}${photo('welcome','inset reveal',false,'25vw')}</div>
+  <div class="service-photo">${photo('shoe-game','reveal')}${photo('floral-welcome','inset reveal',false,'25vw')}</div>
 </section>
 <section class="quote pad">
   ${stars}
@@ -59,7 +59,7 @@ build('index',`
   <span class="eyebrow">A PYE wedding client</span>
   ${button('Read Client Stories','stories.html','link')}
 </section>
-${closing('garlands','It starts with <em>a conversation.</em>')}`)
+${closing('sparkler-entry','It starts with <em>a conversation.</em>')}`)
 
 build('about',`
 <section class="about-start pad">

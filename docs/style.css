@@ -79,7 +79,7 @@ small{font:italic 400 28px var(--serif);color:var(--gold)}
 .film .cover,.film video{z-index:-3}
 .film video{z-index:-2;opacity:0;transition:opacity .5s}
 .film video.playing{opacity:1}
-.film:after,.closing:after,.invitation:after,.service-start:after,.work-start:after{content:'';z-index:-1;background:linear-gradient(90deg,rgba(22,13,9,.67),rgba(25,13,8,.41) 48%,rgba(25,13,8,.04) 78%),linear-gradient(180deg,#130c0ab3,transparent 32%,transparent 57%,#150c096b 85%,#140b0980)}
+.film:after,.closing:after,.invitation:after,.service-start:after,.work-start:after{content:'';z-index:-1;background:linear-gradient(90deg,rgba(22,13,9,.68),rgba(25,13,8,.56) 45%,rgba(25,13,8,.04) 78%),linear-gradient(180deg,#130c0ab3,transparent 32%,transparent 57%,#150c096b 85%,#140b0980)}
 .opening{padding:3.6vh 0 0 7.4vw}
 .opening .eyebrow{color:#f3dfba;letter-spacing:.255em;margin-bottom:28px}
 .opening .eyebrow:before{width:53px}
@@ -144,6 +144,18 @@ details p{padding:0 20px 24px 40px;color:#ede3da}
 .closing .branch,.manifesto .branch{margin-inline:auto}
 .closing h2{font-size:clamp(52px,6.1vw,130px);margin:0 auto 36px;max-width:16ch}
 .closing h2 em{display:block}
+/* Keep the entrance and sparklers clear of the homepage invitation. */
+.index .closing{padding:8vw 4vw 8vw 53%}
+.index .closing:after{background:linear-gradient(90deg,#190f0a22 30%,#190f0ab5 65%,#190f0ac9)}
+.index .closing h2{font-size:clamp(44px,5.55vw,116px)}
+.index .service-photo .photo:first-child img{object-position:center 20%}
+@media(max-width:1000px){
+  .index .closing{min-height:625px;align-items:end;padding:260px 5vw 50px}
+  .index .closing .cover img{object-position:44% center}
+  .index .closing:after{background:linear-gradient(#160c090d 20%,#160c0959 47%,#160c09cc 77%)}
+  .index .closing h2{font-size:clamp(42px,11vw,64px);margin-bottom:25px}
+  .index .closing .branch{display:none}
+}
 footer{padding:70px var(--edge) 28px;background:#261c19}
 .foot-top,.fine,.direct{display:flex;justify-content:space-between;align-items:flex-start;gap:32px}
 footer nav,.touch{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
@@ -348,7 +360,7 @@ form .button{justify-self:start}
   .button{padding:17px 20px;gap:12px}
   .link{gap:12px}
   .film{min-height:max(635px,100svh);padding:155px var(--edge) max(123px,15svh);align-items:end}
-  .film:after{background:linear-gradient(#180c0aa1,transparent 25%,#1d0d0a3d 42%,#160d0ba8 64%,#140b09cc),linear-gradient(90deg,#170d081f,transparent)}
+  .film:after{background:linear-gradient(#180c0aa1,transparent 25%,#1d0d0a65 42%,#160d0bc4 64%,#140b09cc),linear-gradient(90deg,#170d081f,transparent)}
   .film .cover,.film video{height:78%;mask-image:linear-gradient(black 72%,transparent)}
   .opening{padding:0;width:100%}
   .opening .eyebrow{font-size:9px;margin-bottom:19px;letter-spacing:.215em}

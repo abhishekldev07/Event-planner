@@ -21,7 +21,7 @@ export function photo(name,cls='',eager=false,sizes='(max-width: 700px) 100vw, 5
 }
 
 export function closing(image='garlands',heading='Let’s talk about <em>your day.</em>'){
-  return `<section class="closing dark">${photo(image,'cover',false,'100vw')}<div>${branch}<h2>${heading}</h2>${button("Let’s Plan Your Event")}</div></section>`
+  return `<section class="closing dark">${photo(image,'cover',false,image==='sparkler-entry'?'(max-width: 1100px) 1100px, 100vw':'100vw')}<div>${branch}<h2>${heading}</h2>${button("Let’s Plan Your Event")}</div></section>`
 }
 
 export function layout(id,content){
@@ -44,8 +44,8 @@ export function layout(id,content){
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 ${['serif','italic','sans'].map(font=>`<link rel="preload" href="assets/${font}.woff2" as="font" crossorigin>`).join('')}
-<link href="style.css" rel="stylesheet">
-<script src="site.js" defer></script>
+<link href="style.css${id==="index"?"?v=2":""}" rel="stylesheet">
+<script src="site.js${id==="index"?"?v=2":""}" defer></script>
 </head>
 <body class="${id}">
 <a class="skip" href="#main">Skip to content</a>
