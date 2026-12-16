@@ -15,7 +15,7 @@ export const photos = {
   'rose-banquet': [1600,2004,'Red roses framing an ivory stage and a candlelit banquet table'],
   'a-rhythm': [1600,1805,'A pair of golden seats beneath layers of flowers and hanging garlands'],
   'throughout': [987,1024,'Three women in yellow and orange walking down the steps together'],
-  'garden-roses': [1600,2093,'A waterside arch draped in ivory fabric and deep red roses'],
+  'garden-dinner': [814,1024,'Candlelit outdoor dining tables beneath a canopy of string lights'],
   'sunny-stage': [1440,1791,'An outdoor yellow draped stage with sunflowers and hanging decorations'],
   'floral-welcome': [1600,2133,'A reception welcome mirror beside a flower arch and candlelit steps'],
   'shoe-game': [1078,1460,'Guests cheering as a couple sit back to back for the wedding shoe game'],
