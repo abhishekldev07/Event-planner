@@ -80,6 +80,67 @@ all('details').forEach((item,i)=>{
   }
 })
 
+const arch=$('.service-arch')
+if(arch){
+  const stage=$('.arch-stage',arch)
+  const slides=all('.arch-slide')
+  const captions=all('.arch-captions>div')
+  const controls=$('.arch-controls',arch)
+  const count=slides.length
+  const number=n=>String(n).padStart(2,'0')
+  let current=0,start
+
+  function move(step){
+    const focusedSlide=document.activeElement.closest('.arch-slide')
+    const focusedSide=focusedSlide?.dataset.position
+    const focusedLink=document.activeElement.closest('.arch-captions')
+    current=(current+step+count)%count
+    slides.forEach((slide,i)=>{
+      const position=['center','next','prev'][(i-current+count)%count]
+      // Fade the far side photo as it crosses behind the arch.
+      if(position!=='center' && slide.dataset.position!=='center' && !reduced.matches){
+        slide.animate([{opacity:1},{opacity:0,offset:.18},{opacity:0,offset:.68},{opacity:1}],{duration:810})
+      }
+      slide.dataset.position=position
+      captions[i].hidden=i!==current
+    })
+    $('span',controls).textContent=number(current+1)+' / '+number(count)
+    if(focusedSide) $('[data-position="'+focusedSide+'"] a',stage).focus({preventScroll:true})
+    if(focusedLink) $('a',captions[current]).focus({preventScroll:true})
+  }
+
+  for(const slide of slides){
+    const link=$('a',slide)
+    link.setAttribute('role','button')
+    link.onkeydown=e=>{
+      if(e.key===' '){e.preventDefault();link.click()}
+    }
+    link.onclick=e=>{
+      e.preventDefault()
+      move(slide.dataset.position==='next'?1:-1)
+    }
+  }
+  controls.hidden=false
+  $('button:first-child',controls).onclick=()=>move(-1)
+  $('button:last-child',controls).onclick=()=>move(1)
+  arch.onkeydown=e=>{
+    if(e.altKey || e.ctrlKey || e.metaKey) return
+    if(e.key==='ArrowRight' || e.key==='ArrowLeft'){
+      e.preventDefault()
+      move(e.key==='ArrowRight'?1:-1)
+    }
+  }
+  stage.ontouchstart=e=>start=e.touches.length===1?e.touches[0]:null
+  stage.ontouchcancel=()=>start=null
+  stage.ontouchend=e=>{
+    if(!start) return
+    const dx=e.changedTouches[0].clientX-start.clientX
+    const dy=e.changedTouches[0].clientY-start.clientY
+    start=null
+    if(Math.abs(dx)>38 && Math.abs(dx)>Math.abs(dy)) move(dx<0?1:-1)
+  }
+}
+
 const viewer=$('#viewer')
 if(viewer){
   const buttons=all('.gallery button')

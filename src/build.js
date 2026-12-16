@@ -8,6 +8,12 @@ function build(page,html){
 writeFileSync('docs/icon.svg',monogram.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"').replace('0 0 132 68','-10 -43 152 152').replace('<path','<rect x="-10" y="-43" width="152" height="152" fill="#49272c"/><path').replaceAll('currentColor','#f8e8c8'))
 writeFileSync('docs/.nojekyll','')
 
+const featuredServices = [
+  ['sage-portrait','Weddings','Wedding <em>planning</em>'],
+  ['garden-roses','Décor','Event <em>design &amp; décor</em>'],
+  ['dinner-dusk','Celebrations','Private <em>celebrations</em>']
+]
+
 build('index',`
 <section class="film dark">
   <picture class="cover"><source media="(max-aspect-ratio: 4/5)" srcset="assets/portrait.jpg?v=3"><img alt="" fetchpriority="high" src="assets/film.jpg?v=3"></picture>
@@ -47,11 +53,23 @@ build('index',`
     ${beliefs.map(([title,,text],i)=>`<details name="belief" ${i===0?'open':''}><summary><small>${num(i)}</small>${title}</summary><p>${text}</p></details>`).join('')}
   </div>
 </section>
-<section class="preview pad">
-  <div class="copy"><p class="eyebrow">Our services</p><h2>From the first idea <em>to the final toast.</em></h2>
-  <p>A plan for the day, flowers for the room, a team to keep the celebration flowing. Tell us where you’d like a hand.</p>
-  ${button('Explore Our Services','services.html','link')}</div>
-  <div class="service-photo">${photo('shoe-game','reveal')}${photo('garden-dinner-dusk','inset reveal',false,'(max-width: 700px) 36vw, 17vw')}</div>
+<section class="service-arch" id="our-services" aria-labelledby="arch-label" aria-roledescription="carousel">
+  <p class="eyebrow" id="arch-label">Our services</p>
+  <div class="arch-stage">
+    ${featuredServices.map(([image,label],i)=>`<div class="arch-slide" data-position="${['center','next','prev'][i]}">
+      ${photo(image,'',false,i===0?'(max-width: 670px) 125vw, (max-width: 820px) 67vw, (max-width: 1660px) 54vw, 885px':'(max-width: 670px) 76vw, (max-width: 820px) 44vw, (max-width: 1660px) 38vw, 622px')}
+      <a href="services.html#service-${i}">${label} ${arrow}</a>
+    </div>`).join('')}
+  </div>
+  <div class="arch-captions" aria-live="polite" aria-atomic="true">
+    ${featuredServices.map(([,label,title],i)=>`<div${i?' hidden':''}><h2>${title}</h2>
+      <a class="link" href="services.html#service-${i}" aria-label="Discover more about ${label}">Discover more ${arrow}</a></div>`).join('')}
+  </div>
+  <div class="arch-controls" hidden>
+    <button aria-label="Previous service">${arrow}</button>
+    <span>01 / ${num(featuredServices.length-1)}</span>
+    <button aria-label="Next service">${arrow}</button>
+  </div>
 </section>
 <section class="quote pad">
   ${stars}

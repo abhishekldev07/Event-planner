@@ -45,8 +45,8 @@ export function layout(id,content){
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 ${['serif','italic','sans'].map(font=>`<link rel="preload" href="assets/${font}.woff2" as="font" crossorigin>`).join('')}
-<link href="style.css${id==="index"?"?v=3":""}" rel="stylesheet">
-<script src="site.js${id==="index"?"?v=3":""}" defer></script>
+<link href="style.css${id==="index"?"?v=4":""}" rel="stylesheet">
+<script src="site.js${id==="index"?"?v=4":""}" defer></script>
 </head>
 <body class="${id}">
 <a class="skip" href="#main">Skip to content</a>

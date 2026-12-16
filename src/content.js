@@ -8,6 +8,8 @@ export const pages = {
 }
 
 export const photos = {
+  'sage-portrait': [1007,757,'A smiling woman in sage and gold seated among pink and ivory flowers'],
+  'garden-roses': [1600,2093,'Red and cream roses framing a lakeside ceremony space'],
   'rose-mandap': [1440,1800,'A red and ivory flower canopy with strands of blossoms and warm lights'],
   'sunset-terrace': [1440,2445,'A long table with a red runner and individual lamps under a peach evening sky'],
   'flower-canopy': [1600,1782,'Yellow and white garlands forming a round canopy beneath a leafy tree'],
