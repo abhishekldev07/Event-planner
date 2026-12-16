@@ -36,7 +36,7 @@ build('index',`
 <section class="selected pad">
   <div class="section-title"><div><p class="eyebrow">Selected celebrations</p><h2>From our <em>album.</em></h2></div>${button('View All Our Work','work.html','link')}</div>
   <div class="selection">
-    ${[['wedding','The garland exchange','moments'],['under-the-flowers','Under the flowers','decor'],['dinner-dusk','Dinner at dusk','details']].map(([name,label,filter])=>`<a href="work.html?filter=${filter}#album">${photo(name,'reveal',false,'(max-width:700px) 75vw, 35vw')}<span>${label} ${arrow}</span></a>`).join('')}
+    ${[['wedding','The garland exchange','moments'],['rose-mandap','Under the flowers','decor'],['sunset-terrace','Dinner at dusk','details']].map(([name,label,filter])=>`<a href="work.html?filter=${filter}#album">${photo(name,'reveal',false,'(max-width:700px) 75vw, 35vw')}<span>${label} ${arrow}</span></a>`).join('')}
   </div>
 </section>
 <section class="belief dark">

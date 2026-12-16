@@ -394,7 +394,7 @@ form .button{justify-self:start}
   .section-title .link{order:3;margin-top:28px}
   .selection{grid-template-columns:1.1fr .9fr;gap:5vw;margin-top:32px}
   .selection a:first-child{grid-column:1/-1;width:88%}
-  .selection a:first-child .photo{aspect-ratio:.86}
+  .selection a:first-child .photo{aspect-ratio:3/4}
   .selection a:nth-child(2){margin-top:14vw}
   .selection span{font-size:22px;margin-top:11px}
   .selection a:not(:first-child) span{font-size:5.1vw}

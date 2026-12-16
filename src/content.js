@@ -8,6 +8,8 @@ export const pages = {
 }
 
 export const photos = {
+  'rose-mandap': [1440,1800,'A red and ivory flower canopy with strands of blossoms and warm lights'],
+  'sunset-terrace': [1440,2445,'A long table with a red runner and individual lamps under a peach evening sky'],
   'flower-canopy': [1600,1782,'Yellow and white garlands forming a round canopy beneath a leafy tree'],
   'under-the-flowers': [1440,1800,'White flower garlands, banana leaves and brass lamps over a garden ceremony space'],
   'dinner-dusk': [1600,2016,'A long dinner table set with sage green napkins, gold cutlery and blush roses'],
