@@ -51,7 +51,7 @@ build('index',`
   <div class="copy"><p class="eyebrow">Our services</p><h2>From the first idea <em>to the final toast.</em></h2>
   <p>A plan for the day, flowers for the room, a team to keep the celebration flowing. Tell us where you’d like a hand.</p>
   ${button('Explore Our Services','services.html','link')}</div>
-  <div class="service-photo">${photo('shoe-game','reveal')}${photo('garden-dinner','inset reveal',false,'(max-width: 700px) 36vw, 17vw')}</div>
+  <div class="service-photo">${photo('shoe-game','reveal')}${photo('garden-dinner-dusk','inset reveal',false,'(max-width: 700px) 36vw, 17vw')}</div>
 </section>
 <section class="quote pad">
   ${stars}
